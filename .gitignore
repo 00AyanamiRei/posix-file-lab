@@ -1,0 +1,8 @@
+# Build artifacts
+/copymaster
+/obj/
+*.o
+
+# Crash dumps
+/core
+/core.*
